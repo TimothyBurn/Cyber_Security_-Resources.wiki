@@ -21,4 +21,11 @@
 4. Mitre Attack Navigator - https://mitre-attack.github.io/attack-navigator/enterprise/
 5. AttackIQ Academy - https://academy.attackiq.com/learn/dashboard
 
+### Cloud
+
+1. https://cloudskills.io/courses
+
+### OSINT
+
+1. BellingCat repository - https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit
 
