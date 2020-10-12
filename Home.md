@@ -28,5 +28,7 @@
 ### OSINT
 
 1. BellingCat repository - https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit
-2. AML - https://start.me/p/rxeRqr/aml-toolbox
+2. OSINT link repository for AML - https://start.me/p/rxeRqr/aml-toolbox
+3. OSINT link repository - https://start.me/p/BnBb5v/jornadas-osint
+4. OSINT link repository - https://start.me/p/wMdQMQ/tools
 
