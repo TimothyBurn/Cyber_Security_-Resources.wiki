@@ -31,4 +31,6 @@
 2. OSINT link repository for AML - https://start.me/p/rxeRqr/aml-toolbox
 3. OSINT link repository - https://start.me/p/BnBb5v/jornadas-osint
 4. OSINT link repository - https://start.me/p/wMdQMQ/tools
+5. Tools website - https://intelx.io/
+6. Spiderfoot - spiderfoot.net
 
